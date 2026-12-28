@@ -18,9 +18,11 @@ rule fetch_general_geolocation_rules:
         general_geolocation_rules="ncbi/data/general-geolocation-rules.tsv",
     params:
         geolocation_rules_url=config["curate"]["geolocation_rules_url"],
+    # Allow retries in case of network errors
+    retries: 5
     shell:
         """
-        curl {params.geolocation_rules_url} > {output.general_geolocation_rules}
+        curl -fsSL {params.geolocation_rules_url} > {output.general_geolocation_rules}
         """
 
 

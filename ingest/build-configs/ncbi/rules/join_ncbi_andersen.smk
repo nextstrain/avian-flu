@@ -6,8 +6,9 @@ Andersen lab data.
 
 rule select_missing_metadata:
     """
-    Uses tsv-join --exclude flag to exclude matching records so we are
-    left with any missing metadata from the Andersen lab.
+    Exclude Andersen lab records whose SRA accession appears in the NCBI
+    metadata (including comma-separated multi-SRA entries), leaving only
+    records missing from NCBI.
     """
     input:
         ncbi_metadata = "ncbi/results/metadata.tsv",
@@ -18,10 +19,9 @@ rule select_missing_metadata:
         match_field = config["join_ncbi_andersen"]["match_field"],
     shell:
         """
-        tsv-join -H \
-            --exclude \
+        ./build-configs/ncbi/bin/exclude-matching-records \
             --filter-file {input.ncbi_metadata} \
-            --key-fields {params.match_field} \
+            --key-field {params.match_field} \
             {input.andersen_metadata} > {output.missing_metadata}
         """
 

@@ -7,7 +7,7 @@ from sys import stderr, stdin, stdout
 from typing import Optional, Dict
 
 
-EXPECTED_STRAIN_SPLIT_LENGTH = {4, 5}
+MIN_STRAIN_SPLIT_LENGTH = 4
 EXPECTED_STRAIN_SPLIT_PREFIX = "A"
 HUMAN_HOST = "Homo sapiens"
 NCBI_LOCATION_SEPARATOR = ":"
@@ -22,6 +22,9 @@ def parse_strain(strain: str) -> Optional[Dict[str, str]]:
 
         A / <host> / <location> / <sample id> / <year>
 
+    (Where <host> may itself contain '/' characters, e.g.
+    "A/Domestic Grower/Meat-type Turkey/ND/25-024186-001-original/2025".)
+
     For human hosts:
 
         A / <location> / <sample id> / <year>
@@ -29,7 +32,7 @@ def parse_strain(strain: str) -> Optional[Dict[str, str]]:
     """
     split_strain = strain.split("/")
 
-    if (len(split_strain) not in EXPECTED_STRAIN_SPLIT_LENGTH
+    if (len(split_strain) < MIN_STRAIN_SPLIT_LENGTH
             or split_strain[0] != EXPECTED_STRAIN_SPLIT_PREFIX):
         print("WARNING: Unable to parse additional metadata from strain. ",
               f"Encountered unexpected `strain` format {strain!r}",
@@ -40,10 +43,9 @@ def parse_strain(strain: str) -> Optional[Dict[str, str]]:
     if len(split_strain) == 4:
         prefix, location, sample, year = split_strain
         host = HUMAN_HOST
-    elif len(split_strain) == 5:
-        prefix, host, location, sample, year = split_strain
     else:
-        raise ValueError(f"Encountered unsupported strain format {strain!r}")
+        host = "/".join(split_strain[1:-3])
+        location, sample, year = split_strain[-3:]
 
     return {
         "host": host,

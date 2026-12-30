@@ -14,7 +14,9 @@ import re
 from sys import stderr, stdin, stdout
 
 
-SAMPLE_ID_REGEX = r"^A\/[^\/]*\/[^\/]*\/(\d{2}-\d{6}-\d{3})[^\/]*\/\d{4}$"
+# Matches USDA NVSL sample IDs in both legacy (YY-XXXXXX-XXX) and newer
+# (YYGXXXXX-XXX) formats, including strains whose host name contains '/'.
+SAMPLE_ID_REGEX = r"^A\/.+\/[^\/]*\/(\d{2}(?:-\d{6}|[A-Z]\d{5})-\d{3})[^\/]*\/\d{4}(?:[^\/]*)?$"
 STRAIN_FIELD = "strain"
 
 

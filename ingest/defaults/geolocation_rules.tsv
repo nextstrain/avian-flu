@@ -3,6 +3,8 @@
 North America/USA//	North America/USA/?/?
 North America/USA/USA/	North America/USA/?/?
 North America/USA/UNK/UNK	North America/USA/?/?
+North America/USA/UNK/*	North America/USA/?/?
+North America/USA/Unk/*	North America/USA/?/?
 North America/USA/CA/*	North America/USA/California/*
 North America/USA/CA/CA	North America/USA/California/California
 North America/USA/KS/KS	North America/USA/Kansas/Kansas
@@ -79,3 +81,38 @@ North America/USA/Wellfleet/MA	North America/USA/MA/Wellfleet
 North America/USA/Whitinsville/MA	North America/USA/MA/Whitinsville
 North America/USA/Winthrop/MA	North America/USA/MA/Winthrop
 North America/USA/Yarmouth/MA	North America/USA/MA/Yarmouth
+North America/USA/Brookings/Sd	North America/USA/South Dakota/Brookings
+North America/USA/Brookings/SD	North America/USA/South Dakota/Brookings
+North America/USA/Whatcom/Wa	North America/USA/Washington/Whatcom
+North America/USA/Whatcom/WA	North America/USA/Washington/Whatcom
+North America/USA/Zell/Sd	North America/USA/South Dakota/Zell
+North America/USA/Zell/SD	North America/USA/South Dakota/Zell
+
+# Canadian provinces and territories (including overriding '*/*/Bc/* -> Baja California')
+North America/Canada/Ab/*	North America/Canada/Alberta/*
+North America/Canada/AB/*	North America/Canada/Alberta/*
+North America/Canada/Bc/*	North America/Canada/British Columbia/*
+North America/Canada/BC/*	North America/Canada/British Columbia/*
+North America/Canada/British_Columbia/*	North America/Canada/British Columbia/*
+North America/Canada/Mb/*	North America/Canada/Manitoba/*
+North America/Canada/MB/*	North America/Canada/Manitoba/*
+North America/Canada/Nb/*	North America/Canada/New Brunswick/*
+North America/Canada/NB/*	North America/Canada/New Brunswick/*
+North America/Canada/Nl/*	North America/Canada/Newfoundland and Labrador/*
+North America/Canada/NL/*	North America/Canada/Newfoundland and Labrador/*
+North America/Canada/Ns/*	North America/Canada/Nova Scotia/*
+North America/Canada/NS/*	North America/Canada/Nova Scotia/*
+North America/Canada/Nt/*	North America/Canada/Northwest Territories/*
+North America/Canada/NT/*	North America/Canada/Northwest Territories/*
+North America/Canada/Nu/*	North America/Canada/Nunavut/*
+North America/Canada/NU/*	North America/Canada/Nunavut/*
+North America/Canada/On/*	North America/Canada/Ontario/*
+North America/Canada/ON/*	North America/Canada/Ontario/*
+North America/Canada/Pe/*	North America/Canada/Prince Edward Island/*
+North America/Canada/PE/*	North America/Canada/Prince Edward Island/*
+North America/Canada/Qc/*	North America/Canada/Quebec/*
+North America/Canada/QC/*	North America/Canada/Quebec/*
+North America/Canada/Sk/*	North America/Canada/Saskatchewan/*
+North America/Canada/SK/*	North America/Canada/Saskatchewan/*
+North America/Canada/Yt/*	North America/Canada/Yukon/*
+North America/Canada/YT/*	North America/Canada/Yukon/*

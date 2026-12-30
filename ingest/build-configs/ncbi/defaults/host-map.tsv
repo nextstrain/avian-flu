@@ -43,7 +43,7 @@ BOTTLENOSE DOLPHIN	Nonhuman Mammal
 brandt goose	Avian
 Branta canadensis	Avian
 BROWN PELICAN	Avian
-Bovidea	Cattle
+Bovidae	Cattle
 Bubo scandiacus	Avian
 Bubo virginianus	Avian
 Bucephala clangula	Avian
@@ -63,7 +63,9 @@ Cathartes aura	Avian
 Cathartidae sp.	Avian
 cattle	Cattle
 CATTLE MILK PRODUCT	Cattle
-CATTLE,DOMESTIC	CattlE
+CATTLE, DOMESTIC	Cattle
+CATTLE, DOMESTIC (NO BREED SPECIFIED)	Cattle
+CATTLE, DOMESTIC DAIRY (NO BREED SPECIFIED)	Cattle
 CHEETAH	Nonhuman Mammal
 Chenonetta jubata	Avian
 chicken	Avian
@@ -96,7 +98,6 @@ Dove	Avian
 Dromaius novaehollandiae	Avian
 duck	Avian
 EMU	Avian
-Emu	Avian
 environment	Environment
 ERMINE	Nonhuman Mammal
 EURASIAN COLLARED DOVE	Avian
@@ -152,14 +153,14 @@ Mareca strepera	Avian
 Meleagris gallopavo	Avian
 Melegris gallopavo	Avian
 Mephitidae	Nonhuman Mammal
-Mephitis mephitis	Avian
+Mephitis mephitis	Nonhuman Mammal
 MERGANSER	Avian
 Mergus merganser	Avian
 mountain lion	Nonhuman Mammal
 mountain_lion	Nonhuman Mammal
 Mus musculus	Nonhuman Mammal
 Mustela erminea	Nonhuman Mammal
-Mustela lustreola	Nonhuman Mammal
+Mustela lutreola	Nonhuman Mammal
 mute swan	Avian
 NORTHERN SHOVELER	Avian
 Numididae	Avian
@@ -237,11 +238,15 @@ Zenaida asiatica	Avian
 # Additional NCBI host values (USDA-style common names, scientific names, and variants)
 # Avian - scientific names
 Aegypius monachus	Avian
+Anarhynchus nivosus	Avian
 Anas	Avian
 Anas carolinensis	Avian
 Anas fulvigula	Avian
 Anatinae	Avian
 Anser	Avian
+Anser caerulescens caerulescens	Avian
+Anser cygnoides	Avian
+Aquila chrysaetos	Avian
 Ardea alba	Avian
 Ardeidae	Avian
 Asio otus	Avian
@@ -251,42 +256,65 @@ Aythya marila	Avian
 Branta hutchinsii	Avian
 Bucephala albeola	Avian
 Buteo lagopus	Avian
+Buteo platypterus	Avian
 Buteo regalis	Avian
 Buteo swainsoni	Avian
 Calidris alpina	Avian
+Calidris mauri	Avian
+Caracara plancus	Avian
 Catharus guttatus	Avian
 Chroicocephalus philadelphia	Avian
+Chroicocephalus scopulinus	Avian
 Circus hudsonius	Avian
+Corvidae	Avian
 Cyanocitta cristata	Avian
 Egretta thula	Avian
 Falco	Avian
+Fringillidae	Avian
 Fulmarus glacialis	Avian
 Galliformes	Avian
 Gruidae	Avian
 Grus americana	Avian
 Gyps fulvus	Avian
+Himantopus mexicanus	Avian
+Hirundinidae	Avian
+Histrionicus histrionicus	Avian
 Hydroprogne caspia	Avian
+Junco hyemalis	Avian
 Laridae	Avian
 Larus californicus	Avian
+Larus fuscus	Avian
 Larus hyperboreus	Avian
 Larus marinus	Avian
+Leucophaeus atricilla	Avian
+Melanitta americana	Avian
 Melanitta fusca	Avian
+Melanitta perspicillata	Avian
 Nycticorax nycticorax	Avian
+Oxyura jamaicensis	Avian
 Pandion haliaetus	Avian
 Passeridae	Avian
 Perdicinae	Avian
 Phalacrocorax auritus	Avian
 Phoenicopterus roseus	Avian
 Pica hudsonia	Avian
+Psittacus erithacus	Avian
+Rhea americana	Avian
+Rissa tridactyla	Avian
+Rynchops niger	Avian
 Scolopax minor	Avian
+Sialia	Avian
 Somateria mollissima	Avian
 Spatula cyanoptera	Avian
 Sterna hirundo	Avian
 Strigidae	Avian
 Struthio camelus	Avian
 Sturnus vulgaris	Avian
+Tringa flavipes	Avian
 Tyto alba	Avian
+Uria aalge	Avian
 # Avian - common names and USDA-style labels
+AFRICAN GOOSE	Avian
 AFRICAN GRAY PARROT	Avian
 Alectoris chukar	Avian
 AMERICAN BLACK DUCK	Avian
@@ -296,6 +324,7 @@ American Goshawk	Avian
 AMERICAN GREEN-WINGED TEAL	Avian
 AMERICAN WHITE PELICAN	Avian
 AMERICAN WIDGEON	Avian
+AVIAN	Avian
 BAFFLEHEAD	Avian
 BARRED OWL	Avian
 BARROW-GOLDENEYE	Avian
@@ -305,12 +334,20 @@ BIRD, POOLED	Avian
 BLACK SKIMMER	Avian
 BLACK SWAN	Avian
 BLACK-BELLIED PLOVER	Avian
+BLACK-CROWNED NIGHT HERON	Avian
 BLACK-NECK SWAN	Avian
 BLACK-NECKED STILT	Avian
 BLUE JAY	Avian
+BLUEBIRD	Avian
+BLUEJAY	Avian
+BONAPARTE'S GULL	Avian
+BRANDT'S CORMORANT	Avian
 BRANT	Avian
+BRANT GOOSE	Avian
+BROAD-WINGED HAWK	Avian
 BUFFLEHEAD	Avian
 Bufflehead Duck	Avian
+BWTE	Avian
 CANVASBACK	Avian
 Canvasback Duck	Avian
 CASPIAN TERN	Avian
@@ -320,34 +357,53 @@ CHICKEN, DOMESTIC BROILER/MEAT-TYPE	Avian
 CHICKEN, DOMESTIC LAYER	Avian
 CHICKEN, DOMESTIC LBM/BYD	Avian
 CHICKEN, LEGHORN	Avian
+CHINESE GOOSE	Avian
+CHUKAR	Avian
+COMMON BLACKBIRD	Avian
 Comon Goldeneye	Avian
 COMMON GOLDENEYE	Avian
 COMMON GRACKLE	Avian
 COMMON MERGANSER	Avian
+COMMON MURRE	Avian
+COMMON PHEASANT	Avian
+COMMON RHEA	Avian
+COMMON TERN	Avian
 COOPER S HAWK	Avian
+CORMORANT	Avian
 CROW, AMERICAN	Avian
 DARK-EYED JUNCO	Avian
 DOMESTIC BIRD	Avian
 DOMESTIC CHICKEN	Avian
 DOMESTIC GOOSE	Avian
+DOMESTIC GROWER/MEAT-TYPE TURKEY	Avian
 DOMESTIC TURKEY	Avian
 DOUBLE-CRESTED CORMORANT	Avian
+Duck hybrid	Avian
+Duck Hybrid, Mallard X American Black	Avian
 DUCK, AMERICAN BLACK	Avian
 DUCK, DOMESTIC (NOT OTHERWISE SPECIFIED)	Avian
+DUCK, GADWALL	Avian
+DUCK, HARLEQUIN	Avian
+DUCK, HAWAIIAN	Avian
 DUCK, MALLARD	Avian
 DUCK, MOTTLED	Avian
 DUCK, MUSCOVY	Avian
 DUCK, PEKIN	Avian
 DUCK, PINTAIL	Avian
+DUCK, REDHEAD	Avian
 DUCK, RING-NECKED	Avian
 DUCK, WILD (NOT OTHERWISE SPECIFIED)	Avian
 DUCK, WOOD	Avian
 DUNLIN	Avian
 EAGLE, BALD	Avian
 Eared Grebe	Avian
+EASTERN SCREECH OWL	Avian
+EIDER, COMMON	Avian
+Embden Goose	Avian
 EMPEROR GOOSE	Avian
 EURASIAN WIGEON	Avian
 EUROPEAN STARLING	Avian
+EUROPEAN WHITE STORK	Avian
 FALCON, PEREGRINE	Avian
 FINCH	Avian
 FULVOUS WHISTLING-DUCK	Avian
@@ -356,6 +412,7 @@ GADWELL	Avian
 GANNET	Avian
 GLAUCOSE-WINGED GULL	Avian
 GLAUCOUS GULL	Avian
+GLAUCOUS-WINGED GULL	Avian
 GOLDEN EAGLE	Avian
 GOLDENEYE, COMMON	Avian
 GOOSE (NOT OTHERWISE SPECIFIED)	Avian
@@ -366,32 +423,48 @@ GOOSE, EMBDEN	Avian
 GOOSE, GREATER WHITE-FRONTED	Avian
 GOOSE, ROSS'S	Avian
 GOOSE, SNOW	Avian
+GOOSE, WILD (NOT OTHERWISE SPECIFIED)	Avian
 GRACKLE, COMMON	Avian
+GREAT EGRET	Avian
 GREAT-TAILED GRACKLE	Avian
 GREATER SCAUP	Avian
 GREATER WHITE-FRONTED GOOSE	Avian
 Guinea	Avian
 GULL, BONAPARTE'S	Avian
+GULL, CALIFORNIA	Avian
 GULL, GLAUCOUS	Avian
 GULL, HERRING	Avian
+GULL, RING-BILLED	Avian
+GWTE	Avian
 HARRIER, NORTHERN	Avian
+HARRIS'S HAWK	Avian
+HAWK, COOPER'S	Avian
+HAWK, RED-SHOULDERED	Avian
 HAWK, RED-TAILED	Avian
+HAWK, SWAINSON'S	Avian
+HERMIT THRUSH	Avian
 HERON	Avian
 HOODED MERGANSER DUCK	Avian
 HORNED GREBE	Avian
 KITTIWAKE, BLACK-LEGGED	Avian
 LAUGHING GULL	Avian
+LESSER BLACK-BACKED GULL	Avian
 LESSER SNOW GOOSE	Avian
 LESSER YELLOWLEG	Avian
+LONG-EARED OWL	Avian
+LONG-TAILED DUCK	Avian
 Loon, Common	Avian
 MAGPIE	Avian
+MALL	Avian
 MALLARD DUCK	Avian
 Mallard X American Black Duck Hybrid	Avian
+MARBLED GODWIT	Avian
 MERGANSER, HOODED	Avian
 MERLIN	Avian
 MOTTLED DUCK	Avian
 MOURNING DOVE	Avian
 Nene Goose	Avian
+NOPI	Avian
 NORTHERN HARRIER	Avian
 Northern Herrier	Avian
 NORTHERN PINTAIL	Avian
@@ -401,22 +474,28 @@ OWL, BARN	Avian
 OWL, GREAT HORNED	Avian
 PARTRIDGE	Avian
 PARTRIDGE, CHUKAR	Avian
+PEACOCK	Avian
 PELICAN, AMERICAN WHITE	Avian
+PEREGRINE	Avian
 PHEASANT (NOT OTHERWISE SPECIFIED)	Avian
 PHEASANT, RING-NECKED	Avian
 PIE-BILLED GREBE	Avian
 PINTAIL, NORTHERN	Avian
 QUAIL (NOT OTHERWISE SPECIFIED)	Avian
 RAPTOR	Avian
+RED-BILLED GULL	Avian
 Red-breasted Goose	Avian
+RED-FOOTED FALCON	Avian
 RED-NECKED GREBE	Avian
 REDHEAD	Avian
 Redhead Duck	Avian
 RING-BILLED GULL	Avian
 RING-NECKED DUCK	Avian
+RING-NECKED PHEASANT	Avian
 ROCK DOVE	Avian
 Rock Goose	Avian
 ROSS'S GOOSE	Avian
+ROUGH-LEGGED HAWK	Avian
 ROYAL TERN	Avian
 RUDDY DUCK	Avian
 RUDDY TURNSTONE	Avian
@@ -426,8 +505,10 @@ SANDHILL CRANE	Avian
 SEAGULL	Avian
 SHARP-SHINNED HAWK	Avian
 SHOVELER, NORTHERN	Avian
+SNOWY EGRET	Avian
 SNOWY PLOVER	Avian
 SONG SPARROW	Avian
+SPARROW	Avian
 SWAINSON'S HAWK	Avian
 SWAN (NOT OTHERWISE SPECIFIED)	Avian
 SWAN, TRUMPETER	Avian
@@ -437,10 +518,17 @@ TEAL (NOT OTHERWISE SPECIFIED)	Avian
 TEAL, BLUE-WINGED	Avian
 TEAL, CINNAMON	Avian
 TEAL, GREEN-WINGED	Avian
+TERN, COMMON	Avian
 TUNDRA SWAN	Avian
 TURKEY, DOMESTIC (NOT OTHERWISE SPECIFIED)	Avian
+TURKEY, DOMESTIC BREEDER	Avian
+TURKEY, DOMESTIC GROWER/MEAT-TYPE	Avian
+VULTURE (NOT OTHERWISE SPECIFIED)	Avian
 VULTURE, BLACK	Avian
 VULTURE, TURKEY	Avian
+WEST INDIAN WHISTLING-DUCK	Avian
+WHOOPER SWAN	Avian
+WHOOPING CRANE	Avian
 WIGEON	Avian
 WIGEON, AMERICAN	Avian
 WILD BIRD	Avian
@@ -450,24 +538,39 @@ WILD DuckL	Avian
 WILD GOOSE	Avian
 WILD TURKEY	Avian
 WILLET	Avian
+Yellow-headed Caracara	Avian
 # Nonhuman Mammal
 BEAR	Nonhuman Mammal
 BLACK BEAR	Nonhuman Mammal
 BLACK RAT	Nonhuman Mammal
 CAT, DOMESTIC (NOT OTHERWISE SPECIFIED)	Nonhuman Mammal
+CATALINA ISLAND FOX	Nonhuman Mammal
 COUGAR	Nonhuman Mammal
 DEER MOUSE	Nonhuman Mammal
 Didelphis virginiana	Nonhuman Mammal
+DOLPHIN	Nonhuman Mammal
 EASTERN GRAY SQUIRREL	Nonhuman Mammal
+Enhydra lutris	Nonhuman Mammal
+FISHER	Nonhuman Mammal
+GRIZZLY BEAR	Nonhuman Mammal
 HARBOR SEAL	Nonhuman Mammal
 MINK	Nonhuman Mammal
+Mirounga angustirostris	Nonhuman Mammal
+NORTHERN ELEPHANT SEAL	Nonhuman Mammal
 NORWAY RAT	Nonhuman Mammal
 OPOSSUM	Nonhuman Mammal
+OTTER	Nonhuman Mammal
+Pekania pennanti	Nonhuman Mammal
 Phoca vitulina	Nonhuman Mammal
 Platanistidae	Nonhuman Mammal
 Rattus norvegicus	Nonhuman Mammal
 STRIPED SKUNK	Nonhuman Mammal
+Ursus sp.	Nonhuman Mammal
 Weasel	Nonhuman Mammal
-# Cattle-derived products
-PET FOOD	Cattle
-Raw Pet Food	Cattle
+# Environment, mechanical vectors, and food products
+Environmental	Environment
+House fly	Environment
+Musca domestica	Environment
+PET FOOD	Environment
+Raw Pet Food	Environment
+RAW-PET-FOOD	Environment
